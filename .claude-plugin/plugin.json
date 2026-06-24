@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "seo-health-check",
+  "displayName": "SEO Health Check",
+  "version": "1.0.0",
+  "description": "Free SEO audit for any website. Returns a 0-100 health score and the top low-effort, high-impact fixes with copy-paste instructions. Includes a local-business module (Google Business Profile, reviews, NAP, local pack, LocalBusiness schema).",
+  "author": {
+    "name": "BrandMage",
+    "url": "https://brandmage.co"
+  },
+  "homepage": "https://github.com/brenden-dotcom/seo-health-check",
+  "repository": "https://github.com/brenden-dotcom/seo-health-check",
+  "license": "MIT",
+  "keywords": ["seo", "audit", "local-seo", "website", "marketing", "google-business-profile", "schema"]
+}

@@ -1,6 +1,6 @@
 # SEO Health Check 🔍
 
-A free, open-source [Claude](https://claude.com/claude-code) skill that checks the SEO health of **any
+A free, open-source [Claude Code](https://claude.com/claude-code) **plugin** that checks the SEO health of **any
 website** and tells you the **top low-effort, high-impact fixes** — with exact, copy-paste instructions
 for how to fix each one.
 
@@ -48,24 +48,36 @@ Claude:  SEO Health Check — Example Plumbing
 
 ## Install
 
-### Option A — Claude Code (recommended)
+### Option A — Claude Code plugin (recommended)
 
-1. Make sure you have [Claude Code](https://claude.com/claude-code) installed (`npm install -g @anthropic-ai/claude-code`, needs Node 18+).
-2. Copy the skill into your Claude skills folder:
+Two commands. Make sure you have [Claude Code](https://claude.com/claude-code) installed first (`npm install -g @anthropic-ai/claude-code`, needs Node 18+).
 
-   **macOS / Linux**
-   ```bash
-   mkdir -p ~/.claude/skills
-   cp -r skills/seo-health-check ~/.claude/skills/
-   ```
-   **Windows (PowerShell)**
-   ```powershell
-   New-Item -ItemType Directory -Force "$env:USERPROFILE\.claude\skills"
-   Copy-Item -Recurse skills\seo-health-check "$env:USERPROFILE\.claude\skills\"
-   ```
-3. Open Claude Code and say: **`check the SEO health of https://yoursite.com`**
+```
+/plugin marketplace add brenden-dotcom/seo-health-check
+/plugin install seo-health-check@brandmage
+```
 
-### Option B — claude.ai (no install)
+Then just say: **`check the SEO health of https://yoursite.com`**
+
+Updates later with `/plugin marketplace update brandmage`.
+
+### Option B — manual skill install
+
+Prefer not to use the plugin system? Copy the skill straight into your Claude skills folder:
+
+**macOS / Linux**
+```bash
+mkdir -p ~/.claude/skills
+cp -r skills/seo-health-check ~/.claude/skills/
+```
+**Windows (PowerShell)**
+```powershell
+New-Item -ItemType Directory -Force "$env:USERPROFILE\.claude\skills"
+Copy-Item -Recurse skills\seo-health-check "$env:USERPROFILE\.claude\skills\"
+```
+Then say: **`check the SEO health of https://yoursite.com`**
+
+### Option C — claude.ai (no install)
 
 1. In a Claude.ai project, upload the contents of the `skills/seo-health-check/` folder.
 2. Ask: **`check the SEO health of https://yoursite.com`**

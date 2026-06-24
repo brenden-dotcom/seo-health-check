@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "brandmage",
+  "owner": {
+    "name": "BrandMage",
+    "url": "https://brandmage.co"
+  },
+  "description": "Free SEO and marketing tools from BrandMage.",
+  "plugins": [
+    {
+      "name": "seo-health-check",
+      "source": "./",
+      "description": "Free SEO audit for any website. Returns a 0-100 health score and the top low-effort, high-impact fixes with copy-paste instructions, plus a local-business module.",
+      "version": "1.0.0",
+      "author": {
+        "name": "BrandMage"
+      },
+      "homepage": "https://github.com/brenden-dotcom/seo-health-check",
+      "license": "MIT",
+      "keywords": ["seo", "audit", "local-seo", "website", "marketing"]
+    }
+  ]
+}
